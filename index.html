@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Dự Báo Thời Tiết Toàn Quốc</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary p-3 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🌤️ WeatherApp 2026</a>
+            <div class="ms-auto">
+                <span class="text-white me-3" id="welcome-user">Xin chào, Thành viên!</span>
+                <a href="login.html" class="btn btn-outline-light btn-sm">Đăng xuất</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center">
+                <h2 class="mb-2 fw-bold text-secondary">Hệ Thống Dự Báo Thời Tiết</h2>
+                <p class="text-muted fw-semibold" id="current-time">Đang cập nhật thời gian...</p>
+                
+                <div class="input-group mb-3 input-group-lg shadow-sm mt-4">
+                    <input type="text" id="search-input" class="form-control" placeholder="Nhập tên thành phố (Ví dụ: Hội An, Đà Lạt)...">
+                    <button class="btn btn-primary px-4 fw-bold" type="button" id="search-btn">Tìm kiếm</button>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="fw-bold text-dark mb-4 mt-5">📍 Thời tiết các tỉnh thành</h3>
+        <div class="row" id="weather-container">
+            
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Đà Nẵng</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">🌤️</div>
+                    <div class="temp-display">28°C</div>
+                    <p class="fw-bold text-success">Có mây, trời mát</p>
+                    <small class="text-muted">Độ ẩm: 75% | Gió: 12 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Hà Nội</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">🌧️</div>
+                    <div class="temp-display">24°C</div>
+                    <p class="fw-bold text-primary">Có mưa rào</p>
+                    <small class="text-muted">Độ ẩm: 90% | Gió: 15 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>TP. Hồ Chí Minh</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">☀️</div>
+                    <div class="temp-display">34°C</div>
+                    <p class="fw-bold text-danger">Nắng nóng</p>
+                    <small class="text-muted">Độ ẩm: 60% | Gió: 8 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Hội An</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">🍃</div>
+                    <div class="temp-display">29°C</div>
+                    <p class="fw-bold text-warning">Nắng đẹp, lộng gió</p>
+                    <small class="text-muted">Độ ẩm: 70% | Gió: 14 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Đà Lạt</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">🌫️</div>
+                    <div class="temp-display">18°C</div>
+                    <p class="fw-bold text-info">Sương mù, se lạnh</p>
+                    <small class="text-muted">Độ ẩm: 85% | Gió: 10 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Nha Trang</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">☀️</div>
+                    <div class="temp-display">31°C</div>
+                    <p class="fw-bold text-danger">Ít mây, nắng rực rỡ</p>
+                    <small class="text-muted">Độ ẩm: 65% | Gió: 18 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Huế</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">☁️</div>
+                    <div class="temp-display">26°C</div>
+                    <p class="fw-bold text-secondary">Âm u, có mưa ẩm</p>
+                    <small class="text-muted">Độ ẩm: 88% | Gió: 11 km/h</small>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="weather-card">
+                    <h4>Cần Thơ</h4>
+                    <p class="text-muted">Hôm nay</p>
+                    <div class="weather-icon">🌤️</div>
+                    <div class="temp-display">33°C</div>
+                    <p class="fw-bold text-warning">Mây rải rác, nắng oi</p>
+                    <small class="text-muted">Độ ẩm: 68% | Gió: 9 km/h</small>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="text-center py-4 bg-dark text-white-50 mt-5">
+        <p class="mb-0">© 2026 Trang web Thời Tiết Đơn Giản - Học Lập Trình Web</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

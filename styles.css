@@ -1,0 +1,46 @@
+/* Cấu hình chung cho trang đăng ký/đăng nhập */
+.auth-body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Khung card đăng ký/đăng nhập */
+.auth-card {
+    background: white;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Định dạng thẻ thời tiết ở trang chủ */
+.weather-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng khi di chuột qua thẻ thời tiết */
+.weather-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.weather-icon {
+    font-size: 3.5rem;
+    margin: 15px 0;
+}
+
+.temp-display {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #e17055;
+    margin-bottom: 10px;
+}
